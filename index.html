@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+    <title>Happy Diwali 🪔 Deepawali Wishes - By Sagar</title>
+    
+    <!-- Open Graph Meta Tags for Beautiful Sharing with Image -->
+    <meta property="og:title" content="शुभ दीपावली 🪔 Happy Diwali Wishes">
+    <meta property="og:description" content="तपाईं र तपाईंको परिवारलाई दीपावलीको शुभकामना! आपको और आपके परिवार को दीपावली की हार्दिक शुभकामनाएँ!">
+    <meta property="og:image" content="https://sad-azure-qqqk4xtf2a.edgeone.app/laxmi.gif">
+    <meta property="og:image:secure_url" content="https://sad-azure-qqqk4xtf2a.edgeone.app/laxmi.gif">
+    <meta property="og:image:type" content="image/gif">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Maa Laxmi - Happy Diwali">
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Diwali Wishes">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="शुभ दीपावली 🪔 Happy Diwali Wishes">
+    <meta name="twitter:description" content="तपाईं र तपाईंको परिवारलाई दीपावलीको शुभकामना!">
+    <meta name="twitter:image" content="https://sad-azure-qqqk4xtf2a.edgeone.app/laxmi.gif">
+    <meta name="twitter:image:alt" content="Maa Laxmi - Happy Diwali">
+    
+    <!-- WhatsApp specific -->
+    <meta property="og:image:url" content="https://sad-azure-qqqk4xtf2a.edgeone.app/laxmi.gif">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a3e 0%, #2d1b69 50%, #0f0c29 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Header Ad Container */
+        .header-ad {
+            width: 100%;
+            min-height: 50px;
+            text-align: center;
+            padding: 5px 0;
+            background: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            top: 0;
+            z-index: 998;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Footer Ad Container */
+        .footer-ad {
+            width: 100%;
+            min-height: 50px;
+            text-align: center;
+            padding: 5px 0;
+            background: rgba(0, 0, 0, 0.5);
+            position: fixed;
+            bottom: 0;
+            z-index: 998;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* Floating Diyas Animation */
+        .diya {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            font-size: 35px;
+            z-index: 1;
+            pointer-events: none;
+            animation: float 15s infinite ease-in-out;
+            opacity: 0.8;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            25% {
+                transform: translateY(-20px) rotate(5deg);
+            }
+            50% {
+                transform: translateY(-40px) rotate(-5deg);
+            }
+            75% {
+                transform: translateY(-20px) rotate(3deg);
+            }
+        }
+        
+        /* Welcome Screen Styles */
+        .welcome-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            background: linear-gradient(135deg, #1a1a3e 0%, #2d1b69 50%, #0f0c29 100%);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        
+        .welcome-screen.hidden {
+            opacity: 0;
+            transform: scale(1.2);
+            pointer-events: none;
+        }
+        
+        .welcome-heading {
+            font-size: 2.8rem;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+            color: #ffd700;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+            animation: pulse 2s infinite;
+            padding: 0 20px;
+        }
+        
+        .welcome-subtext {
+            font-size: 1.2rem;
+            color: #ffaa00;
+            margin-bottom: 30px;
+            text-align: center;
+            padding: 0 20px;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .enter-button {
+            background: linear-gradient(135deg, #ff9a00 0%, #ff5e00 100%);
+            color: white;
+            border: none;
+            padding: 18px 45px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 30px rgba(255, 94, 0, 0.6);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            animation: glow 2s infinite alternate;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 5px 20px rgba(255, 94, 0, 0.4), 0 0 20px rgba(255, 215, 0, 0.5); }
+            to { box-shadow: 0 5px 35px rgba(255, 94, 0, 0.7), 0 0 40px rgba(255, 215, 0, 0.8); }
+        }
+        
+        .enter-button:before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.4);
+            transform: translate(-50%, -50%);
+            transition: width 0.5s, height 0.5s;
+        }
+        
+        .enter-button:active:before {
+            width: 400px;
+            height: 400px;
+        }
+        
+        .enter-button:active {
+            transform: scale(0.95);
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: radial-gradient(circle, #fff 0%, rgba(255,255,255,0) 70%);
+            border-radius: 50%;
+            animation: sparkle 2s linear infinite;
+        }
+        
+        @keyframes sparkle {
+            0% { transform: scale(0) rotate(0deg); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: scale(2) rotate(180deg); opacity: 0; }
+        }
+        
+        /* Main Content Styles */
+        .main-content {
+            opacity: 0;
+            transition: opacity 1s ease-in;
+            width: 100%;
+            max-width: 500px;
+            padding: 65px 15px 65px 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .main-content.visible {
+            opacity: 1;
+        }
+        
+        #fireworks-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .content-container {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .heading {
+            font-size: 2.3rem;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
+            color: #ffd700;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+            animation: glow-text 2s ease-in-out infinite alternate;
+            line-height: 1.3;
+        }
+        
+        @keyframes glow-text {
+            from { text-shadow: 0 0 20px rgba(255, 215, 0, 0.7); }
+            to { text-shadow: 0 0 30px rgba(255, 215, 0, 1), 0 0 40px rgba(255, 165, 0, 0.8); }
+        }
+        
+        .image-container {
+            position: relative;
+            width: 95%;
+            max-width: 450px;
+            margin: 15px 0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3);
+            animation: image-glow 3s ease-in-out infinite alternate;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 165, 0, 0.1) 100%);
+        }
+        
+        @keyframes image-glow {
+            from { box-shadow: 0 10px 40px rgba(255, 215, 0, 0.3); }
+            to { box-shadow: 0 10px 50px rgba(255, 215, 0, 0.6), 0 0 30px rgba(255, 165, 0, 0.4); }
+        }
+        
+        .laxmi-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 15px;
+        }
+        
+        .wishes-container {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.15) 0%, rgba(255, 165, 0, 0.1) 100%);
+            border-radius: 20px;
+            padding: 20px;
+            margin: 20px 0;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            box-shadow: 0 8px 32px rgba(255, 215, 0, 0.2);
+        }
+        
+        .wish-text {
+            font-size: 1.05rem;
+            text-align: center;
+            margin: 12px 0;
+            color: #fff;
+            line-height: 1.7;
+        }
+        
+        .wish-nepali {
+            color: #ffd700;
+            font-weight: 600;
+            font-size: 1.15rem;
+        }
+        
+        .wish-hindi {
+            color: #ffcc00;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .wish-english {
+            color: #ffaa00;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        
+        .subline {
+            font-size: 0.85rem;
+            text-align: center;
+            margin: 15px 0;
+            color: rgba(255, 255, 255, 0.7);
+            font-style: italic;
+        }
+        
+        .input-container {
+            width: 100%;
+            margin: 15px 0;
+        }
+        
+        .name-input {
+            width: 100%;
+            padding: 14px;
+            font-size: 1.05rem;
+            border-radius: 12px;
+            border: 2px solid rgba(255, 215, 0, 0.3);
+            background: rgba(255, 255, 255, 0.95);
+            color: #333;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .name-input:focus {
+            outline: none;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(255, 215, 0, 0.4);
+            border-color: #ffd700;
+        }
+        
+        .share-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            width: 100%;
+            margin: 20px 0;
+        }
+        
+        .share-button {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        
+        .share-button.messenger {
+            background: linear-gradient(135deg, #0084FF 0%, #0066CC 100%);
+        }
+        
+        .share-button.facebook {
+            background: linear-gradient(135deg, #1877F2 0%, #0D5DBD 100%);
+        }
+        
+        .share-button.twitter {
+            background: linear-gradient(135deg, #1DA1F2 0%, #0C85D0 100%);
+        }
+        
+        .share-button:before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .share-button:active:before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .share-button:active {
+            transform: scale(0.96);
+        }
+        
+        .share-note {
+            font-size: 0.8rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            margin: 10px 0;
+        }
+        
+        .share-info {
+            font-size: 0.75rem;
+            text-align: center;
+            color: rgba(255, 215, 0, 0.8);
+            margin: 5px 0;
+            padding: 8px;
+            background: rgba(255, 215, 0, 0.1);
+            border-radius: 8px;
+        }
+        
+        .toast {
+            position: fixed;
+            bottom: 70px;
+            left: 50%;
+            transform: translateX(-50%) translateY(150px);
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            opacity: 0;
+            transition: all 0.4s;
+            z-index: 1001;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+        
+        .music-control {
+            position: fixed;
+            bottom: 70px;
+            right: 15px;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.3) 0%, rgba(255, 165, 0, 0.3) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            cursor: pointer;
+            z-index: 999;
+            box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+            border: 2px solid rgba(255, 215, 0, 0.5);
+        }
+        
+        .music-control:active {
+            transform: scale(0.9);
+        }
+        
+        .music-control.playing {
+            animation: music-pulse 1s infinite;
+        }
+        
+        @keyframes music-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); box-shadow: 0 4px 30px rgba(255, 215, 0, 0.6); }
+        }
+        
+        .copy-button {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+            transition: all 0.3s;
+            margin: 10px 0;
+            position: relative;
+            overflow: hidden;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        .copy-button:active {
+            transform: scale(0.96);
+        }
+        
+        .url-display {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 12px 15px;
+            margin: 10px 0;
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.8);
+            word-break: break-all;
+            max-width: 100%;
+            text-align: center;
+        }
+        
+        .made-by {
+            text-align: center;
+            margin: 25px 0 10px 0;
+            padding: 18px;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.2) 0%, rgba(255, 165, 0, 0.15) 100%);
+            border-radius: 15px;
+            border: 2px solid rgba(255, 215, 0, 0.4);
+            box-shadow: 0 5px 25px rgba(255, 215, 0, 0.2);
+        }
+        
+        .made-by-text {
+            font-size: 1.05rem;
+            color: #ffd700;
+            font-weight: bold;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+            letter-spacing: 0.5px;
+        }
+        
+        @media (min-width: 768px) {
+            .heading {
+                font-size: 3rem;
+            }
+            .welcome-heading {
+                font-size: 3.5rem;
+            }
+            .share-buttons {
+                grid-template-columns: 1fr 1fr;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Ad -->
+    <div class="header-ad">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : 'd6f0058184814c4c28fb732adf49d689',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//weekendorgans.com/d6f0058184814c4c28fb732adf49d689/invoke.js"></script>
+    </div>
+
+    <!-- Floating Diyas -->
+    <div class="diya" style="top: 15%; left: 5%; animation-delay: 0s;">🪔</div>
+    <div class="diya" style="top: 25%; right: 8%; animation-delay: 2s;">🪔</div>
+    <div class="diya" style="top: 60%; left: 10%; animation-delay: 4s;">🪔</div>
+    <div class="diya" style="top: 70%; right: 12%; animation-delay: 6s;">🪔</div>
+
+    <!-- Welcome Screen -->
+    <div class="welcome-screen" id="welcome-screen">
+        <div class="sparkle" style="top: 20%; left: 10%;"></div>
+        <div class="sparkle" style="top: 30%; right: 15%; animation-delay: 0.5s;"></div>
+        <div class="sparkle" style="bottom: 25%; left: 12%; animation-delay: 1s;"></div>
+        <div class="sparkle" style="bottom: 35%; right: 8%; animation-delay: 1.5s;"></div>
+        <div class="sparkle" style="top: 50%; left: 20%; animation-delay: 0.8s;"></div>
+        <div class="sparkle" style="top: 45%; right: 25%; animation-delay: 1.2s;"></div>
+        
+        <h1 class="welcome-heading">🪔 शुभ दीपावली 🪔</h1>
+        <p class="welcome-subtext">Happy Diwali - Deepawali Wishes</p>
+        <button id="enter-button" class="enter-button">🎆 Enter Celebration 🎆</button>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="main-content" id="main-content">
+        <canvas id="fireworks-canvas"></canvas>
+        
+        <div class="content-container">
+            <h1 class="heading">🪔 शुभ दीपावली 🪔</h1>
+            
+            <!-- SIMPLE IMAGE - NO COMPLICATIONS -->
+            <div class="image-container">
+                <div class="sparkle" style="top: 5%; left: 5%;"></div>
+                <div class="sparkle" style="top: 10%; right: 8%; animation-delay: 0.5s;"></div>
+                <div class="sparkle" style="bottom: 10%; left: 10%; animation-delay: 1s;"></div>
+                <div class="sparkle" style="bottom: 15%; right: 5%; animation-delay: 1.5s;"></div>
+                
+                <img 
+                    src="https://sad-azure-qqqk4xtf2a.edgeone.app/laxmi.gif" 
+                    alt="Maa Laxmi - Happy Diwali" 
+                    class="laxmi-image" 
+                    id="laxmi-image">
+            </div>
+            
+            <div class="wishes-container">
+                <!-- NEPALI FIRST -->
+                <p class="wish-text wish-nepali">
+                    🪔 तपाईं र तपाईंको परिवारलाई दीपावलीको हार्दिक शुभकामना! 🪔
+                </p>
+                <!-- HINDI SECOND -->
+                <p class="wish-text wish-hindi">
+                    🪔 आपको और आपके परिवार को दीपावली की हार्दिक शुभकामनाएँ! 🪔
+                </p>
+                <!-- ENGLISH THIRD -->
+                <p class="wish-text wish-english">
+                    🪔 Wishing you and your family a very Happy Diwali! May this festival of lights bring joy, prosperity, and happiness to your life! 🪔
+                </p>
+            </div>
+            
+            <p class="subline">(यो शुभकामना '<span id="sender-preview">Sagar</span> की तरफ़ से' भनेर पठाइनेछ)</p>
+            
+            <div class="input-container">
+                <input type="text" id="sender-name" class="name-input" placeholder="आपका नाम लिखें (जस्तै: Sagar)" value="Sagar" aria-label="Enter your name">
+            </div>
+            
+            <div class="share-buttons">
+                <button id="share-whatsapp" class="share-button">
+                    <span>📱</span> WhatsApp
+                </button>
+                <button id="share-messenger" class="share-button messenger">
+                    <span>💬</span> Messenger
+                </button>
+                <button id="share-facebook" class="share-button facebook">
+                    <span>📘</span> Facebook
+                </button>
+                <button id="share-twitter" class="share-button twitter">
+                    <span>🐦</span> Twitter
+                </button>
+            </div>
+            <p class="share-note">🎉 Share करेपछि तपाईंका साथीहरूले पनि यो page खोलेर अरूलाई wish गर्न सक्छन! 🎉</p>
+            <p class="share-info">💡 Image सहित link share हुन्छ - तिनीहरूले पनि आफ्नो नाम राखेर अरूलाई पठाउन सक्छन्!</p>
+            
+            <div class="url-display" id="url-display"></div>
+            <button id="copy-button" class="copy-button">📋 Copy Link</button>
+            
+            <div class="made-by">
+                <p class="made-by-text">✨ Made with ❤️ by Sagar ✨</p>
+            </div>
+        </div>
+        
+        <div id="music-control" class="music-control">🎵</div>
+        
+        <div id="toast" class="toast"></div>
+    </div>
+    
+    <!-- Footer Ad -->
+    <div class="footer-ad">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : 'd6f0058184814c4c28fb732adf49d689',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//weekendorgans.com/d6f0058184814c4c28fb732adf49d689/invoke.js"></script>
+    </div>
+    
+    <!-- Background Music - Lakshmi Aarti -->
+    <audio id="background-music" preload="metadata" loop>
+        <source src="https://kind-maroon-jdtkpdybem.edgeone.app/दीपावली_विशेष_लक्ष्मी_जी_की_आरती___ॐ_जय_लक्ष्मी_माता_Om_Jai_Lakshmi_Aarti_🪔__ANURADHA_PAUDWAL_songs(256k).mp3" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const welcomeScreen = document.getElementById('welcome-screen');
+            const mainContent = document.getElementById('main-content');
+            const enterButton = document.getElementById('enter-button');
+            const backgroundMusic = document.getElementById('background-music');
+            const urlDisplay = document.getElementById('url-display');
+            const pageUrl = window.location.href;
+            
+            // Set current URL in meta tags and display
+            document.querySelector('meta[property="og:url"]').setAttribute('content', pageUrl);
+            urlDisplay.textContent = pageUrl;
+            
+            // Enter button - Start celebration
+            enterButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                enterButton.style.transform = 'scale(0.92)';
+                
+                setTimeout(() => {
+                    enterButton.style.transform = '';
+                    welcomeScreen.classList.add('hidden');
+                    
+                    setTimeout(() => {
+                        mainContent.classList.add('visible');
+                        initFireworks();
+                        startMusic();
+                    }, 400);
+                    
+                    setTimeout(() => {
+                        welcomeScreen.style.display = 'none';
+                    }, 1200);
+                }, 150);
+            });
+            
+            enterButton.addEventListener('touchstart', function(e) {
+                e.preventDefault();
+                enterButton.click();
+            });
+            
+            // Start background music
+            function startMusic() {
+                backgroundMusic.play().then(() => {
+                    musicControl.textContent = '🔇';
+                    musicControl.classList.add('playing');
+                }).catch(e => {
+                    console.log("Music autoplay blocked:", e);
+                    musicControl.textContent = '🎵';
+                });
+            }
+            
+            // Optimized Fireworks Animation
+            let fireworksInitialized = false;
+            
+            function initFireworks() {
+                if (fireworksInitialized) return;
+                fireworksInitialized = true;
+                
+                const canvas = document.getElementById('fireworks-canvas');
+                const ctx = canvas.getContext('2d', { alpha: true });
+                
+                function resizeCanvas() {
+                    canvas.width = window.innerWidth;
+                    canvas.height = window.innerHeight;
+                }
+                
+                window.addEventListener('resize', resizeCanvas);
+                resizeCanvas();
+                
+                class Particle {
+                    constructor(x, y, color, velocity) {
+                        this.x = x;
+                        this.y = y;
+                        this.color = color;
+                        this.velocity = velocity;
+                        this.opacity = 1;
+                        this.decay = Math.random() * 0.02 + 0.01;
+                    }
+                    
+                    update() {
+                        this.velocity.x *= 0.98;
+                        this.velocity.y *= 0.98;
+                        this.velocity.y += 0.08;
+                        this.x += this.velocity.x;
+                        this.y += this.velocity.y;
+                        this.opacity -= this.decay;
+                    }
+                    
+                    draw() {
+                        ctx.save();
+                        ctx.globalAlpha = this.opacity;
+                        ctx.fillStyle = this.color;
+                        ctx.beginPath();
+                        ctx.arc(this.x, this.y, 2, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.restore();
+                    }
+                }
+                
+                class Firework {
+                    constructor(x, y) {
+                        this.x = x;
+                        this.y = y;
+                        this.particles = [];
+                        this.exploded = false;
+                        this.velocity = {
+                            x: (Math.random() - 0.5) * 3,
+                            y: -Math.random() * 10 - 10
+                        };
+                    }
+                    
+                    update() {
+                        if (!this.exploded) {
+                            this.velocity.y += 0.2;
+                            this.x += this.velocity.x;
+                            this.y += this.velocity.y;
+                            
+                            if (this.velocity.y >= 0) {
+                                this.explode();
+                            }
+                        } else {
+                            for (let i = this.particles.length - 1; i >= 0; i--) {
+                                this.particles[i].update();
+                                if (this.particles[i].opacity <= 0) {
+                                    this.particles.splice(i, 1);
+                                }
+                            }
+                        }
+                    }
+                    
+                    explode() {
+                        this.exploded = true;
+                        const colors = ['#ff9a00', '#ff5e00', '#ffd700', '#ffcc00', '#ff6b00', '#ffaa00'];
+                        const particleCount = Math.random() * 40 + 60;
+                        
+                        for (let i = 0; i < particleCount; i++) {
+                            const angle = (Math.PI * 2) * (i / particleCount);
+                            const velocity = Math.random() * 5 + 2;
+                            const color = colors[Math.floor(Math.random() * colors.length)];
+                            
+                            this.particles.push(new Particle(
+                                this.x,
+                                this.y,
+                                color,
+                                {
+                                    x: Math.cos(angle) * velocity,
+                                    y: Math.sin(angle) * velocity
+                                }
+                            ));
+                        }
+                    }
+                    
+                    draw() {
+                        if (!this.exploded) {
+                            ctx.fillStyle = '#fff';
+                            ctx.beginPath();
+                            ctx.arc(this.x, this.y, 3, 0, Math.PI * 2);
+                            ctx.fill();
+                        } else {
+                            this.particles.forEach(particle => particle.draw());
+                        }
+                    }
+                }
+                
+                const fireworks = [];
+                let lastFireworkTime = 0;
+                
+                function animateFireworks(currentTime) {
+                    ctx.fillStyle = 'rgba(26, 26, 62, 0.15)';
+                    ctx.fillRect(0, 0, canvas.width, canvas.height);
+                    
+                    if (currentTime - lastFireworkTime > 800) {
+                        if (Math.random() < 0.7) {
+                            fireworks.push(new Firework(
+                                Math.random() * canvas.width,
+                                canvas.height
+                            ));
+                        }
+                        lastFireworkTime = currentTime;
+                    }
+                    
+                    for (let i = fireworks.length - 1; i >= 0; i--) {
+                        fireworks[i].update();
+                        fireworks[i].draw();
+                        
+                        if (fireworks[i].exploded && fireworks[i].particles.length === 0) {
+                            fireworks.splice(i, 1);
+                        }
+                    }
+                    
+                    requestAnimationFrame(animateFireworks);
+                }
+                
+                requestAnimationFrame(animateFireworks);
+            }
+            
+            // Music control
+            const musicControl = document.getElementById('music-control');
+            let musicPlaying = false;
+            
+            musicControl.addEventListener('click', () => {
+                if (musicPlaying) {
+                    backgroundMusic.pause();
+                    musicControl.textContent = '🎵';
+                    musicControl.classList.remove('playing');
+                    showToast('संगीत रोकियो 🎵');
+                } else {
+                    backgroundMusic.play().then(() => {
+                        musicControl.textContent = '🔇';
+                        musicControl.classList.add('playing');
+                        showToast('लक्ष्मी आरती बजिरहेको छ 🎶');
+                    }).catch(() => {
+                        showToast('संगीत चलाउन सकिएन');
+                    });
+                }
+                musicPlaying = !musicPlaying;
+            });
+            
+            // Name input and preview
+            const senderNameInput = document.getElementById('sender-name');
+            const senderPreview = document.getElementById('sender-preview');
+            
+            senderNameInput.addEventListener('input', () => {
+                const name = senderNameInput.value.trim() || 'Sagar';
+                senderPreview.textContent = name;
+            });
+            
+            // Toast notification
+            const toast = document.getElementById('toast');
+            
+            function showToast(message) {
+                toast.textContent = message;
+                toast.classList.add('show');
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                }, 3000);
+            }
+            
+            // Generate share message - NEPALI, HINDI, ENGLISH order
+            function getShareMessage() {
+                const senderName = senderNameInput.value.trim() || 'Sagar';
+                return `🪔✨ ${senderName} की तरफ़ से शुभ दीपावली! ✨🪔
+
+🪔 तपाईं र तपाईंको परिवारलाई दीपावलीको हार्दिक शुभकामना!
+🪔 आपको और आपके परिवार को दीपावली की हार्दिक शुभकामनाएँ!
+🪔 Wishing you a very Happy Diwali filled with joy, prosperity and happiness!
+
+💝 From ${senderName} with love
+
+👉 यो link खोल्नुहोस् र तपाईं पनि आफ्नो नाम राखेर अरूलाई दीवाली wish पठाउन सक्नुहुन्छ!
+🎁 Click here to view and share wishes:
+${pageUrl}
+
+✨ Share the joy of Diwali! ✨`;
+            }
+            
+            // WhatsApp Share
+            document.getElementById('share-whatsapp').addEventListener('click', () => {
+                const message = getShareMessage();
+                const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+                showToast('WhatsApp खोलिदै छ... Image सहित link share हुनेछ! 📱🖼️');
+            });
+            
+            // Messenger Share
+            document.getElementById('share-messenger').addEventListener('click', () => {
+                const messengerUrl = `fb-messenger://share/?link=${encodeURIComponent(pageUrl)}&app_id=`;
+                window.location.href = messengerUrl;
+                setTimeout(() => {
+                    const fallbackUrl = `https://www.facebook.com/dialog/send?link=${encodeURIComponent(pageUrl)}&app_id=&redirect_uri=${encodeURIComponent(pageUrl)}`;
+                    window.open(fallbackUrl, '_blank');
+                }, 500);
+                showToast('Messenger खोलिदै छ... Image देखिनेछ! 💬🖼️');
+            });
+            
+            // Facebook Share
+            document.getElementById('share-facebook').addEventListener('click', () => {
+                const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}&quote=${encodeURIComponent(getShareMessage())}`;
+                window.open(facebookUrl, '_blank', 'width=600,height=500');
+                showToast('Facebook खोलिदै छ... Image preview देखिनेछ! 📘🖼️');
+            });
+            
+            // Twitter Share
+            document.getElementById('share-twitter').addEventListener('click', () => {
+                const senderName = senderNameInput.value.trim() || 'Sagar';
+                const text = `🪔 ${senderName} की तरफ़ से शुभ दीपावली! ✨\n\nHappy Diwali wishes with love! Click to view and share:`;
+                const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(pageUrl)}`;
+                window.open(twitterUrl, '_blank', 'width=600,height=500');
+                showToast('Twitter खोलिदै छ... Image card देखिनेछ! 🐦🖼️');
+            });
+            
+            // Copy Link
+            const copyButton = document.getElementById('copy-button');
+            
+            copyButton.addEventListener('click', () => {
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(pageUrl).then(() => {
+                        showToast('लिङ्क कपी भयो! पेस्ट गरेर जहाँ पनि पठाउनुहोस्! 📋✅');
+                    }).catch(() => {
+                        fallbackCopy(pageUrl);
+                    });
+                } else {
+                    fallbackCopy(pageUrl);
+                }
+            });
+            
+            function fallbackCopy(text) {
+                const textArea = document.createElement('textarea');
+                textArea.value = text;
+                textArea.style.position = 'fixed';
+                textArea.style.left = '-9999px';
+                textArea.style.top = '0';
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                
+                try {
+                    document.execCommand('copy');
+                    showToast('लिङ्क कपी भयो! जहाँ पनि पठाउनुहोस्! 📋✅');
+                } catch (err) {
+                    showToast('कपी गर्न सकिएन 😔');
+                }
+                
+                document.body.removeChild(textArea);
+            }
+        });
+    </script>
+</body>
+</html>
